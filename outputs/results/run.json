@@ -1,0 +1,39 @@
+{
+  "mode": "from-saved",
+  "environment": {
+    "python": "3.10.12",
+    "numpy": "1.26.4",
+    "scipy": "1.13.0",
+    "matplotlib": "3.5.1",
+    "platform": "Linux"
+  },
+  "workers": 8,
+  "blas_threads": 1,
+  "resumed": false,
+  "seconds": 2.488811805844307,
+  "data_sha256": {
+    "maxima.json": "5d567a59baa7c98b3cb9490005e044ed6f78705f7af90ae9172cbbadad6b5ae8",
+    "rounding.json": "6b59abc6d50dfc37dc2e84cc5bb714bf9f931a5823f8ffbc51460be4a3f1d921",
+    "worst_case.json": "d888855d4c45f5c2bd4e6663197b76391cad772943a07d81c9d7b0d03b46eb11"
+  },
+  "paper_data_sha256": {
+    "maxima.json": "5d567a59baa7c98b3cb9490005e044ed6f78705f7af90ae9172cbbadad6b5ae8",
+    "rounding.json": "6b59abc6d50dfc37dc2e84cc5bb714bf9f931a5823f8ffbc51460be4a3f1d921",
+    "worst_case.json": "d888855d4c45f5c2bd4e6663197b76391cad772943a07d81c9d7b0d03b46eb11"
+  },
+  "source_sha256": {
+    "reproduce.py": "7ff95affdbe6fcd8f54f0167adb7d377e726c79dfb26a98a1e672df6c4a01c24",
+    "src/__init__.py": "7fbacc95e8cae62b997d8e30d2c5d3a44196c4ddcc275d4f19768ccd5e0198fb",
+    "src/es24_integer.py": "76078b46f6344292ca3ebebd56738a9759fd04623c153970385a11e8eee25584",
+    "src/models.py": "026583ebb18d2938805dd43ec34f3eeceecb1cbf3df3ae42c8816c90e16e0920",
+    "src/optimize.py": "f805b49fed0af23b9562cf403d80a08dde3fcd4aade7778ccadf6621cd435ac1",
+    "src/peaks.py": "3973ec68138685642a79d9c4e0dac665dc09d98184b164928e520492765ba78e",
+    "src/plots.py": "9073fad9049b6b70110199060054870f20e87359ed841bfac32f3c642e1b132b",
+    "src/rounding.py": "e480fb73793b914466513775d2381ae1c395384fee4e279bb36307a8a512bbb5",
+    "src/verify.py": "9f22ac586865170b1d3f0a217d757f7d0208f58f6b9599ce6ae5b0affadf4fde",
+    "inputs/rounding_start.json": "5ec17420f2c504a6bb21636f6c4f47cac08b63aa3c4c0093a45a34e589db7fa6"
+  },
+  "verification_passed": true,
+  "comparison": null,
+  "global_optimum_certified": false
+}
